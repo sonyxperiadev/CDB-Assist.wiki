@@ -17,3 +17,9 @@ The voltage levels on these pins are programmable in two groups if a basic restr
 By default the GPIO voltage reference is set to 5V to be able to switch analog/digital signals up to 5V with the switches while also giving the highest headroom for the UART pins (that voltage level is set by sampling the VRef pin to avoid any latchup issues with targets that don't deal with backfed voltage into their RX pins when targets are unpowered), but this behavior can be overridden in the firmware. Earlier versions of the debug board had a completely different design which always required an external voltage reference for the UART (and the switches were fixed at 5V without any way of using the pins as generic GPIO).
 
 The UART itself is exposed to the host system as a second ACM serial port and can deal with any bitrate from 50bps to 4Mbps. Due to the way the UART is implemented in programmable logic it is hardcoded to only do 8 data bits and 1 stop bit, this is a limitation that is on the todo list to fix.
+
+###Cables and test clips
+Suitable test clips and ribbon cable for the CDB Assist GPIO connector: Sparkfun ([CAB-09556] and [CAB-09741]) or similar.
+
+[CAB-09556]: https://www.sparkfun.com/short/9556
+[CAB-09741]: https://www.sparkfun.com/short/9741

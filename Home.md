@@ -18,4 +18,7 @@ Features:
 * Programmable resistance can be applied between USB ID pin and ground to simulate all known RID values
 * Capable of simulating keypresses in a matrix by using three analog switches. This has been used to "press" the reflash button and the power button on targets to facilitate automated flashing and testing. See [10-pin connector pinout page] for other uses of the pins.
 
+The [eLinux wiki page] has more information (showing an earlier version of the board but the usage applies to this version as well)
+
 [10-pin connector pinout page]: https://github.com/sonyxperiadev/CDB-Assist/wiki/10-pin-DUT-GPIO-connector-pinout
+[eLinux wiki page]: http://elinux.org/Sony_Debug_Assist_board
